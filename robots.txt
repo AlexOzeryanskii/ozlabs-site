@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Поиск и ответы ИИ — разрешены явно
+User-agent: Yandex
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://ozlabs.app/sitemap.xml
