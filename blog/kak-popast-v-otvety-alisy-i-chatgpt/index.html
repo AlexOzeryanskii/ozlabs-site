@@ -22,9 +22,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/unbounded-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=202612031300">
+<link rel="stylesheet" href="/assets/css/style.css?v=202612041720">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Как попасть в ответы Алисы AI и ChatGPT: что реально работает","description":"Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"ru-RU","mainEntityOfPage":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/","image":"https://ozlabs.app/og.png","author":{"@type":"Organization","name":"OZ LABS","url":"https://ozlabs.app/"},"publisher":{"@id":"https://ozlabs.app/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Как попасть в ответы Алисы AI и ChatGPT: что реально работает","description":"Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"ru-RU","mainEntityOfPage":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/","image":"https://ozlabs.app/og.png","author":{"@type":"Person","name":"Александр Озерянский","jobTitle":"основатель OZ LABS","worksFor":{"@id":"https://ozlabs.app/#org"}},"publisher":{"@id":"https://ozlabs.app/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://ozlabs.app/"},{"@type":"ListItem","position":2,"name":"Статьи","item":"https://ozlabs.app/blog/"},{"@type":"ListItem","position":3,"name":"Ответы Алисы и ChatGPT","item":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли попасть в ответы Алисы, если сайта нет в топе Яндекса?","acceptedAnswer":{"@type":"Answer","text":"Шансы невелики. По данным исследования «Ашманов и партнёры», о котором писал Mail.ru, к началу 2026 года доля сайтов не из топ-10 в ответах Алисы упала примерно до 10%. Сначала нужно обычное SEO."}},{"@type":"Question","name":"Нужен ли файл llms.txt, чтобы сайт попал в ответы нейросетей?","acceptedAnswer":{"@type":"Answer","text":"Это необязательно. Google прямо пишет, что его поиск не использует llms.txt. Файл не вредит и может пригодиться другим ИИ-системам, но не заменяет качественный контент и позиции в поиске."}},{"@type":"Question","name":"Что разрешить в robots.txt, чтобы сайт показывался в поиске ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"Нужно разрешить робота OAI-SearchBot. Именно он отвечает за показ сайтов в поиске ChatGPT. Робот GPTBot собирает данные для обучения моделей, и его можно запретить отдельно."}}]}</script>
 </head>
@@ -37,8 +37,8 @@
       <span class="logo-text"><b>OZ LABS</b><span>digital engineering</span></span>
     </a>
     <nav class="nav" aria-label="Основное меню">
-      <a href="/#services">Услуги</a>
-      <a href="/#prices">Цены</a>
+      <a href="/uslugi/">Услуги</a>
+      <a href="/ceny/">Цены</a>
       <a href="/#process">Как работаем</a>
       <a href="/blog/" aria-current="page">Статьи</a>
       <a href="/#faq">Вопросы</a>
@@ -48,8 +48,8 @@
       <details class="menu">
         <summary aria-label="Открыть меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
         <nav class="menu-panel" aria-label="Меню">
-          <a href="/#services">Услуги</a>
-          <a href="/#prices">Цены</a>
+          <a href="/uslugi/">Услуги</a>
+          <a href="/ceny/">Цены</a>
           <a href="/#process">Как работаем</a>
           <a href="/blog/">Статьи</a>
           <a href="/#faq">Вопросы</a>
@@ -67,7 +67,7 @@
     <span class="kicker">// нейросети</span>
     <h1>Как попасть в ответы Алисы AI и ChatGPT: что реально работает</h1>
     <p class="lead">Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.</p>
-    <div class="meta"><span>Команда OZ LABS</span><time datetime="2026-12-03">3 декабря 2026</time><span>5 мин чтения</span></div>
+    <div class="meta"><span>Александр Озерянский, основатель OZ LABS</span><time datetime="2026-12-03">3 декабря 2026</time><span>5 мин чтения</span></div>
   </header>
   <article class="prose">
 <div class="tldr"><b>Коротко</b>Нейросети берут ответы в основном из сайтов, которые и так стоят высоко в обычном поиске. Поэтому путь в ответы Алисы и ChatGPT начинается с обычного SEO, а дальше помогают три вещи: открыть сайт для ИИ-роботов, писать так, чтобы текст было удобно цитировать, и следить за видимостью в Вебмастере.</div>
@@ -142,6 +142,10 @@
 <li><a href="https://ppc.world/news/cherez-vebmaster-teper-mozhno-otslezhivat-vidimost-sayta-v-otvetah-alisy-ai/" rel="noopener">ppc.world: в Вебмастере появилась видимость сайта в ответах Алисы AI (07.04.2026)</a></li>
 </ul>
 
+    <h2>Услуги по теме</h2>
+    <ul><li><a href="/uslugi/prodvizhenie-v-nejrosetyah/">GEO-продвижение в нейросетях</a> — в пакете «Основной» · 80–120 тыс. ₽/мес</li><li><a href="/uslugi/audit-sajta-pod-ii/">Аудит сайта под ИИ</a> — от 15 000 ₽ · 7–10 дней</li><li><a href="/uslugi/besplatnyj-audit/">Бесплатный аудит сайта</a> — бесплатно · 1–2 дня</li></ul>
+    <h2>Читайте также</h2>
+    <ul><li><a href="/blog/pochemu-sajt-ne-prinosit-zayavki/">Почему сайт не приносит заявки: 12 причин и как проверить самому</a></li><li><a href="/blog/skolko-stoit-seo-2026/">Сколько стоит SEO-продвижение сайта в 2026 году</a></li></ul>
     <div class="cta-box">
       <b>Хотите знать, что мешает вашему сайту? Пришлите адрес — покажем 3 главные ошибки бесплатно.</b>
       <a class="btn btn-dark" href="https://t.me/+77078378387" rel="noopener" data-goal="telegram">Написать в Telegram <span class="arrow" aria-hidden="true">→</span></a>
@@ -152,6 +156,9 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
+    <nav class="foot-nav" aria-label="Услуги"><a href="/uslugi/seo-audit/">SEO-аудит сайта</a><a href="/uslugi/besplatnyj-audit/">Бесплатный аудит сайта</a><a href="/uslugi/audit-sajta-pod-ii/">Аудит сайта под ИИ</a><a href="/uslugi/prodvizhenie-v-nejrosetyah/">GEO-продвижение в нейросетях</a><a href="/uslugi/">Все услуги</a><a href="/ceny/">Цены</a></nav>
+  </div>
+  <div class="wrap">
     <span>© 2026 OZ LABS · SEO-студия · <a href="/blog/">Статьи</a> · <a href="/privacy/">Политика конфиденциальности</a></span>
     <span>ИП Озерянский А. А. · ОГРНИП 317237500431692</span>
   </div>
@@ -160,6 +167,6 @@
   <p>Мы используем cookie и Яндекс Метрику, чтобы понимать, как посетители пользуются сайтом. Подробнее — в <a href="/privacy/">политике конфиденциальности</a>.</p>
   <div class="consent-btns"><button type="button" class="btn btn-accent" data-consent="yes">Принять</button><button type="button" class="btn btn-line" data-consent="no">Отклонить</button></div>
 </div>
-<script src="/assets/js/main.js?v=202612031300" defer></script>
+<script src="/assets/js/main.js?v=202612041720" defer></script>
 </body>
 </html>
