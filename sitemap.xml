@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ozlabs.app/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://ozlabs.app/privacy/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ozlabs.app/uslugi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ozlabs.app/uslugi/seo-audit/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ozlabs.app/uslugi/besplatnyj-audit/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ozlabs.app/uslugi/audit-sajta-pod-ii/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ozlabs.app/uslugi/prodvizhenie-v-nejrosetyah/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ozlabs.app/ceny/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ozlabs.app/blog/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://ozlabs.app/blog/pochemu-sajt-ne-prinosit-zayavki/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://ozlabs.app/blog/skolko-stoit-seo-2026/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ozlabs.app/blog/pochemu-sajt-ne-prinosit-zayavki/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ozlabs.app/blog/skolko-stoit-seo-2026/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://ozlabs.app/privacy/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
