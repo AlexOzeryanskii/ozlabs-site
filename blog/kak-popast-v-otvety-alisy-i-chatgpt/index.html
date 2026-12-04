@@ -22,9 +22,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/unbounded-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=202612041720">
+<link rel="stylesheet" href="/assets/css/style.css?v=202612041733">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Как попасть в ответы Алисы AI и ChatGPT: что реально работает","description":"Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"ru-RU","mainEntityOfPage":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/","image":"https://ozlabs.app/og.png","author":{"@type":"Person","name":"Александр Озерянский","jobTitle":"основатель OZ LABS","worksFor":{"@id":"https://ozlabs.app/#org"}},"publisher":{"@id":"https://ozlabs.app/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Как попасть в ответы Алисы AI и ChatGPT: что реально работает","description":"Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.","datePublished":"2026-12-03","dateModified":"2026-12-03","inLanguage":"ru-RU","mainEntityOfPage":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/","image":"https://ozlabs.app/og.png","author":{"@type":"Person","@id":"https://ozlabs.app/o-studii/#founder","name":"Александр Озерянский","jobTitle":"основатель OZ LABS","url":"https://ozlabs.app/o-studii/","worksFor":{"@id":"https://ozlabs.app/#org"}},"publisher":{"@id":"https://ozlabs.app/#org"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://ozlabs.app/"},{"@type":"ListItem","position":2,"name":"Статьи","item":"https://ozlabs.app/blog/"},{"@type":"ListItem","position":3,"name":"Ответы Алисы и ChatGPT","item":"https://ozlabs.app/blog/kak-popast-v-otvety-alisy-i-chatgpt/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли попасть в ответы Алисы, если сайта нет в топе Яндекса?","acceptedAnswer":{"@type":"Answer","text":"Шансы невелики. По данным исследования «Ашманов и партнёры», о котором писал Mail.ru, к началу 2026 года доля сайтов не из топ-10 в ответах Алисы упала примерно до 10%. Сначала нужно обычное SEO."}},{"@type":"Question","name":"Нужен ли файл llms.txt, чтобы сайт попал в ответы нейросетей?","acceptedAnswer":{"@type":"Answer","text":"Это необязательно. Google прямо пишет, что его поиск не использует llms.txt. Файл не вредит и может пригодиться другим ИИ-системам, но не заменяет качественный контент и позиции в поиске."}},{"@type":"Question","name":"Что разрешить в robots.txt, чтобы сайт показывался в поиске ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"Нужно разрешить робота OAI-SearchBot. Именно он отвечает за показ сайтов в поиске ChatGPT. Робот GPTBot собирает данные для обучения моделей, и его можно запретить отдельно."}}]}</script>
 </head>
@@ -52,6 +52,7 @@
           <a href="/ceny/">Цены</a>
           <a href="/#process">Как работаем</a>
           <a href="/blog/">Статьи</a>
+          <a href="/o-studii/">О студии</a>
           <a href="/#faq">Вопросы</a>
           <a href="https://t.me/+77078378387" rel="noopener" data-goal="telegram">Написать в Telegram</a>
         </nav>
@@ -67,7 +68,7 @@
     <span class="kicker">// нейросети</span>
     <h1>Как попасть в ответы Алисы AI и ChatGPT: что реально работает</h1>
     <p class="lead">Как нейросети выбирают сайты для ответов, что официально говорят Яндекс, Google и OpenAI, какие шаги помогают попасть в ответы ИИ — и какие советы бесполезны.</p>
-    <div class="meta"><span>Александр Озерянский, основатель OZ LABS</span><time datetime="2026-12-03">3 декабря 2026</time><span>5 мин чтения</span></div>
+    <div class="meta"><a href="/o-studii/" style="color:inherit">Александр Озерянский, основатель OZ LABS</a><time datetime="2026-12-03">3 декабря 2026</time><span>5 мин чтения</span></div>
   </header>
   <article class="prose">
 <div class="tldr"><b>Коротко</b>Нейросети берут ответы в основном из сайтов, которые и так стоят высоко в обычном поиске. Поэтому путь в ответы Алисы и ChatGPT начинается с обычного SEO, а дальше помогают три вещи: открыть сайт для ИИ-роботов, писать так, чтобы текст было удобно цитировать, и следить за видимостью в Вебмастере.</div>
@@ -156,7 +157,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <nav class="foot-nav" aria-label="Услуги"><a href="/uslugi/seo-audit/">SEO-аудит сайта</a><a href="/uslugi/besplatnyj-audit/">Бесплатный аудит сайта</a><a href="/uslugi/audit-sajta-pod-ii/">Аудит сайта под ИИ</a><a href="/uslugi/prodvizhenie-v-nejrosetyah/">GEO-продвижение в нейросетях</a><a href="/uslugi/">Все услуги</a><a href="/ceny/">Цены</a></nav>
+    <nav class="foot-nav" aria-label="Услуги"><a href="/uslugi/seo-audit/">SEO-аудит сайта</a><a href="/uslugi/besplatnyj-audit/">Бесплатный аудит сайта</a><a href="/uslugi/audit-sajta-pod-ii/">Аудит сайта под ИИ</a><a href="/uslugi/prodvizhenie-v-nejrosetyah/">GEO-продвижение в нейросетях</a><a href="/uslugi/">Все услуги</a><a href="/ceny/">Цены</a><a href="/o-studii/">О студии</a></nav>
   </div>
   <div class="wrap">
     <span>© 2026 OZ LABS · SEO-студия · <a href="/blog/">Статьи</a> · <a href="/privacy/">Политика конфиденциальности</a></span>
@@ -167,6 +168,6 @@
   <p>Мы используем cookie и Яндекс Метрику, чтобы понимать, как посетители пользуются сайтом. Подробнее — в <a href="/privacy/">политике конфиденциальности</a>.</p>
   <div class="consent-btns"><button type="button" class="btn btn-accent" data-consent="yes">Принять</button><button type="button" class="btn btn-line" data-consent="no">Отклонить</button></div>
 </div>
-<script src="/assets/js/main.js?v=202612041720" defer></script>
+<script src="/assets/js/main.js?v=202612041733" defer></script>
 </body>
 </html>
