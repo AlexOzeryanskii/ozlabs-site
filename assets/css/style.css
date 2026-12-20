@@ -277,3 +277,9 @@ p{margin:0}
 .ba td.bad{color:var(--bad)}.ba td.good{color:var(--accent)}
 @media (max-width:640px){.ba td:first-child{white-space:normal}.ba th,.ba td{padding:10px 8px;font-size:14px}}
 .hero h1 .h1-sub{display:block;font-family:var(--body);font-weight:700;font-size:clamp(17px,1.7vw,22px);line-height:1.3;letter-spacing:0;color:var(--soft);margin-bottom:18px}
+@media (max-width:640px){
+  .ba-stack thead{display:none}.ba-stack tr{display:block;padding:14px 0;border-bottom:1px solid var(--line2)}
+  .ba-stack td{display:flex;justify-content:space-between;gap:20px;border:0;padding:5px 0;text-align:right}
+  .ba-stack td::before{content:attr(data-l);color:var(--muted);text-align:left;flex:0 0 42%}
+  .ba-stack td:first-child{font-size:17px;text-align:left}.ba-stack td:first-child::before{content:none}
+}
